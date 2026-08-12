@@ -1,0 +1,34 @@
+.box {
+    display: flex;
+    width: 60%;
+    aspect-ratio: 5 / 2;
+    margin: 0 auto;
+    
+    border: 2px solid black;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.box > div:first-child {
+    width: 40%;
+    height: 100%;
+}
+
+.box > div:first-child img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-content {
+    width: 60%;
+    display: flex;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    flex-direction: column;
+}
+
+.project-content button {
+    margin-top: auto;
+    width: 15%;
+}

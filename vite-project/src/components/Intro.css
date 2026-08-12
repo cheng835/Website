@@ -1,0 +1,28 @@
+.section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(20px, 5vw, 80px);
+    padding: 30px;
+
+
+    color: black;
+}
+
+.section h1 {
+    font-size: 100px;
+}
+
+.intro-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.intro-photo{
+    width: 300px;
+    height: auto;
+    padding: 30px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
